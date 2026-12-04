@@ -1,0 +1,111 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+
+body {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+
+main {
+    flex: 1;
+    background-image: url('img/fondo.jpeg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 40px 20px;
+}
+
+
+header {
+    background-color: #000000;
+    color: #ffffff;
+    text-align: center;
+    padding: 25px 0;
+}
+
+header h1 {
+    font-size: 2.2rem;
+    letter-spacing: 1px;
+}
+
+
+nav {
+    background-color: #333333;
+    padding: 18px 0;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: space-around; 
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+nav ul li a {
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 1.1rem;
+    transition: color 0.3s ease;
+}
+
+nav ul li a:hover {
+    color: #cccccc;
+}
+
+
+.contenedor-tarjetas {
+    display: flex;
+    justify-content: center;
+    gap: 35px; /* Espacio entre tarjetas */
+    flex-wrap: wrap; /* Permite que bajen de línea en pantallas pequeñas */
+    max-width: 1300px;
+    width: 100%;
+}
+
+.tarjeta {
+    background-color: #ffffff;
+    border-radius: 15px;
+    padding: 20px;
+    width: 260px;
+    text-align: center;
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.25);
+    transition: transform 0.3s ease;
+}
+
+
+.tarjeta img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover; 
+    border-radius: 4px;
+    margin-bottom: 18px;
+}
+
+.tarjeta h2 {
+    font-size: 1.15rem;
+    color: #111111;
+    font-weight: bold;
+}
+
+/* Pie de página negro */
+footer {
+    background-color: #000000;
+    color: #ffffff;
+    text-align: center;
+    padding: 18px 0;
+    font-weight: bold;
+    font-size: 0.95rem;
+}
